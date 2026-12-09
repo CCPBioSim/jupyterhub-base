@@ -211,6 +211,8 @@ jobs:
                 "docking-workflow",
                 #"enhanced-sampling-workshop",
                 "equilibration-workshop",
+                "fibrilgen-workshop",
+                "mdna-workshop",
                 "mm-gbsa-workshop",
                 #"nemd-workshop",
                 "openff-workshop",
@@ -222,8 +224,10 @@ jobs:
                 "protein-simulation-workshop",
                 "python-workshop",
                 "qmmm-workshop",
+                "shapespyer-workshop",
                 "structure-validation-workshop",
-                "ubiquitin-analysis-workshop"]
+                "ubiquitin-analysis-workshop"
+                ]
     name: trigger ${{ matrix.repos }}
     steps:  
       - name: Trigger to build workshops
